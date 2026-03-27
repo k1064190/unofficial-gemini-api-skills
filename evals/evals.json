@@ -1,0 +1,23 @@
+{
+  "skill_name": "unofficial-gemini-api",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I want to implement a Python chatbot that uses Google's unofficial Gemini API with cookies",
+      "expected_output": "Code that uses gemini_webapi library with proper authentication using Secure_1PSID cookies",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "How can I access Gemini's web API programmatically without paying for an API key? I heard there's a reverse-engineered library.",
+      "expected_output": "Explanation and code using gemini_webapi with cookie-based authentication",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Write me a Python script that streams responses from Gemini using the unofficial web API with browser cookies",
+      "expected_output": "Code using gemini_webapi with generate_content_stream() and cookie authentication, possibly from cookie.txt or .env",
+      "files": []
+    }
+  ]
+}
